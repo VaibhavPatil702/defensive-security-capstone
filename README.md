@@ -1,4 +1,4 @@
-@'
+
 # Defensive Security Assessment Capstone (Task 05)
 
  1. Scope, Authorization & Rules of Engagement
